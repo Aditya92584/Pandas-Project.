@@ -88,7 +88,5 @@ Through this project, I learned:
 
 ## 🔗 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/aditya-srivastava-253b16334/
-
-GitHub: https://github.com/Aditya92584
+LinkedIn: [Click Here](https://www.linkedin.com/in/aditya-srivastava-253b16334/) | GitHub: [Click Here](https://github.com/Aditya92584)
 
