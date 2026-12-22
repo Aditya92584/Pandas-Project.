@@ -3,7 +3,7 @@
 ## 📘 Topics Covered
 
 ### ✅ Pandas Fundamentals
-- Creating Series & DataFrames
+- Creating Series & DataFrames 
 - Data Selection & Filtering
 - Data Operations
 
